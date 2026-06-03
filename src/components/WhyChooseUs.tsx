@@ -9,17 +9,17 @@ import { motion } from 'motion/react';
 
 export default function WhyChooseUs() {
   const icons = [
-    <Ship className="h-6 w-6 text-[#10B981]" />,
-    <Sun className="h-6 w-6 text-[#10B981]" />,
-    <Award className="h-6 w-6 text-[#10B981]" />
+    <Ship className="h-6 w-6 text-[#2563EB]" />,
+    <Sun className="h-6 w-6 text-[#2563EB]" />,
+    <Award className="h-6 w-6 text-[#2563EB]" />
   ];
 
   return (
-    <section id="why-choose-us" className="py-10 sm:py-12 bg-[#F7FEE7] relative overflow-hidden select-none">
+    <section id="why-choose-us" className="py-10 sm:py-12 bg-[#F8FAFC] relative overflow-hidden select-none">
       
       {/* Wave Decorative Background (CSS Only) */}
       <div className="absolute top-0 left-0 w-full overflow-hidden leading-none rotate-180 opacity-5">
-        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="relative block w-full h-[60px]" style={{ fill: '#10B981' }}>
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="relative block w-full h-[60px]" style={{ fill: '#2563EB' }}>
           <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,54.05,17.17,81.1,25.38s55.51,16.51,83.82,23.47S262.88,67.24,321.39,56.44Z"></path>
         </svg>
       </div>
@@ -28,14 +28,14 @@ export default function WhyChooseUs() {
         
         {/* Section Title */}
         <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">
-          <span className="text-[#10B981] text-xs font-bold font-mono tracking-widest uppercase block mb-2">
+          <span className="text-[#2563EB] text-xs font-bold font-mono tracking-widest uppercase block mb-2">
             The Golden Standard
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#064E3B] leading-tight">
+          <h2 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#0F172A] leading-tight">
             Why Thousands of Families Trust Us
           </h2>
-          <div className="w-12 h-1 bg-[#10B981] mx-auto mt-4 rounded-full" />
-          <p className="text-sm text-[#064E3B]/70 mt-4 leading-relaxed font-sans">
+          <div className="w-12 h-1 bg-[#2563EB] mx-auto mt-4 rounded-full" />
+          <p className="text-sm text-[#0F172A]/70 mt-4 leading-relaxed font-sans">
             We are redefining seafood sourcing for the South Indian household, bridging the gap between coastal harbor authenticity and your premium kitchen table.
           </p>
         </div>
@@ -50,19 +50,19 @@ export default function WhyChooseUs() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-20px' }}
               transition={{ duration: 0.5, delay: idx * 0.08 }}
-              className="bg-white p-8 rounded-2xl border border-[#ECFCCB]/50 hover:border-[#F7FEE7] shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col items-start gap-4 relative overflow-hidden group"
+              className="bg-white p-8 rounded-2xl border border-[#E0F2FE]/50 hover:border-[#F8FAFC] shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col items-start gap-4 relative overflow-hidden group"
             >
-              <div className="absolute top-0 right-0 w-24 h-24 bg-[#10B981]/5 rounded-bl-[100px] transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform" />
+              <div className="absolute top-0 right-0 w-24 h-24 bg-[#2563EB]/5 rounded-bl-[100px] transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform" />
               
-              <div className="p-3.5 bg-[#F7FEE7] text-[#064E3B] rounded-xl group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 shadow-sm">
+              <div className="p-3.5 bg-[#F8FAFC] text-[#0F172A] rounded-xl group-hover:bg-[#2563EB] group-hover:text-white transition-all duration-300 shadow-sm">
                 {icons[idx] || <Ship className="h-6 w-6" />}
               </div>
 
               <div>
-                <h3 className="font-serif text-lg font-bold text-[#064E3B] tracking-tight group-hover:text-[#10B981] transition-colors mb-2">
+                <h3 className="font-serif text-lg font-bold text-[#0F172A] tracking-tight group-hover:text-[#2563EB] transition-colors mb-2">
                   {block.title}
                 </h3>
-                <p className="text-xs text-[#064E3B]/70 leading-relaxed font-sans">
+                <p className="text-xs text-[#0F172A]/70 leading-relaxed font-sans">
                   {block.desc}
                 </p>
               </div>

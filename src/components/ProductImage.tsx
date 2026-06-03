@@ -105,20 +105,20 @@ export function ProductImage({
 
   if (hasError && !isCustom) {
     return (
-      <div className="group/img relative w-full h-full flex flex-col items-center justify-center p-4 bg-[#F7FEE7] text-[#064E3B]/70 rounded-2xl border-2 border-dashed border-[#ECFCCB] select-none text-center">
-        <UploadCloud className="w-8 h-8 text-[#10B981] mb-2 animate-bounce" />
-        <span className="text-[11px] font-bold text-[#064E3B]/80 block line-clamp-1 font-mono">
+      <div className="group/img relative w-full h-full flex flex-col items-center justify-center p-4 bg-[#F8FAFC] text-[#0F172A]/70 rounded-2xl border-2 border-dashed border-[#E0F2FE] select-none text-center">
+        <UploadCloud className="w-8 h-8 text-[#2563EB] mb-2 animate-bounce" />
+        <span className="text-[11px] font-bold text-[#0F172A]/80 block line-clamp-1 font-mono">
           {filename}
         </span>
         <button
           onClick={triggerUpload}
-          className="mt-2 text-[10px] bg-[#10B981] hover:bg-[#064E3B] text-white font-medium py-1 px-2.5 rounded-full shadow-sm flex items-center gap-1 transition-colors"
+          className="mt-2 text-[10px] bg-[#2563EB] hover:bg-[#0F172A] text-white font-medium py-1 px-2.5 rounded-full shadow-sm flex items-center gap-1 transition-colors"
         >
           <Camera className="w-3 h-3" />
           Click to Upload Image
         </button>
-        <span className="text-[9px] text-[#064E3B]/50 mt-2 block">
-          Or place your image in <code className="bg-[#F7FEE7] px-1 py-0.5 rounded text-[#10B981] font-semibold font-mono">public/</code>
+        <span className="text-[9px] text-[#0F172A]/50 mt-2 block">
+          Or place your image in <code className="bg-[#F8FAFC] px-1 py-0.5 rounded text-[#2563EB] font-semibold font-mono">public/</code>
         </span>
         <input
           type="file"
@@ -132,10 +132,10 @@ export function ProductImage({
   }
 
   return (
-    <div className="group/img relative w-full h-full bg-[#F7FEE7] rounded-2xl overflow-hidden flex items-center justify-center">
+    <div className="group/img relative w-full h-full bg-[#F8FAFC] rounded-2xl overflow-hidden flex items-center justify-center">
       {!isLoaded && (
-        <div className="absolute inset-0 bg-[#F7FEE7] animate-pulse flex items-center justify-center">
-          <ImageIcon className="w-6 h-6 text-[#ECFCCB] animate-spin" />
+        <div className="absolute inset-0 bg-[#F8FAFC] animate-pulse flex items-center justify-center">
+          <ImageIcon className="w-6 h-6 text-[#E0F2FE] animate-spin" />
         </div>
       )}
       <img
@@ -204,9 +204,9 @@ export function ProductImage({
           <button
             onClick={triggerUpload}
             title="Upload Custom Image"
-            className="p-2 bg-white/90 hover:bg-white text-[#064E3B] rounded-full shadow transition-all hover:scale-110 flex items-center gap-1.5 text-xs font-semibold px-3"
+            className="p-2 bg-white/90 hover:bg-white text-[#0F172A] rounded-full shadow transition-all hover:scale-110 flex items-center gap-1.5 text-xs font-semibold px-3"
           >
-            <Camera className="w-3.5 h-3.5 text-[#10B981]" />
+            <Camera className="w-3.5 h-3.5 text-[#2563EB]" />
             <span>Upload Image</span>
           </button>
           
@@ -214,7 +214,7 @@ export function ProductImage({
             <button
               onClick={handleRemoveCustomImage}
               title="Revert to Default"
-              className="p-2 bg-[#10B981]/90 hover:bg-[#10B981] text-white rounded-full shadow transition-all hover:scale-110"
+              className="p-2 bg-[#2563EB]/90 hover:bg-[#2563EB] text-white rounded-full shadow transition-all hover:scale-110"
             >
               <Trash2 className="w-3.5 h-3.5" />
             </button>
